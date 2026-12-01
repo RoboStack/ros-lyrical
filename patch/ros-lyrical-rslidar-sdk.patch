@@ -1,7 +1,16 @@
 diff --git a/CMakeLists.txt b/CMakeLists.txt
-index 5febf7d..308eca6 100644
+index 5febf7d..4402ca0 100644
 --- a/CMakeLists.txt
 +++ b/CMakeLists.txt
+@@ -5,7 +5,7 @@ project(rslidar_sdk)
+ #=======================================
+ # Custom Point Type (XYZI,XYZIRT, XYZIF, XYZIRTF)
+ #=======================================
+-set(POINT_TYPE XYZI)
++set(POINT_TYPE XYZIRT)
+ 
+ option(ENABLE_TRANSFORM "Enable transform functions" OFF)
+ if(${ENABLE_TRANSFORM})
 @@ -188,11 +188,11 @@ endif(roscpp_FOUND)
  #Ros2#
  if(rclcpp_FOUND)

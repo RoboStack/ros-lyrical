@@ -250,6 +250,8 @@ rqt_plot:
   build_number: 28
 rqt_py_common:
   build_number: 28
+rslidar_sdk:
+  build_number: 28
 rviz2:
   build_number: 28
 rviz_common:
